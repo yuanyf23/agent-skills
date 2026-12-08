@@ -1,5 +1,7 @@
 # Agent Skills
 
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 一组可直接装载进智能体（WorkBuddy / Codex / Claude 等支持 Agent Skills 的运行时）的技能包，每个都来自真实工作场景里反复踩坑后的固化产物。
 
 技能不是提示词模板，而是**带可执行脚本、参考文档与硬性约束的作业手册**：给智能体一套明确的执行路径，让它在该停的地方停、该核的地方核。

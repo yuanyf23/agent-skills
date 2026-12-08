@@ -1,0 +1,48 @@
+name: 技能报错
+description: 某个技能在运行时走不通、脚本报错或产出不对
+title: "[技能] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: 哪个技能
+      options:
+        - caxa-company-drawing
+        - cad-agent-skills
+        - ui-design-library
+        - self-improving-agent
+        - skill-vetter-oc
+        - 其他 / 不确定
+    validations:
+      required: true
+
+  - type: input
+    id: runtime
+    attributes:
+      label: 运行环境
+      description: 哪个运行时装载的技能，语言版本
+      placeholder: WorkBuddy / Codex；Python 3.12
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: 你的指令与技能的反应
+      placeholder: |
+        指令：「按公司图框出一张 A4 竖放的零件图」
+        实际：技能停在「找不到 ezdxf」这一步，没继续
+    validations:
+      required: true
+
+  - type: textarea
+    id: expect
+    attributes:
+      label: 期望它怎么做
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 报错原文 / 相关文件
+      description: 贴 traceback 或涉及的 SKILL.md 片段；不要贴公司名、真实图纸名

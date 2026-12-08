@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 什么算一个合格的技能
+    url: https://github.com/yuanyf23/agent-skills/blob/main/CONTRIBUTING.md
+    about: 收录标准、目录约定、写作要求都在这份指南里，先看完再提

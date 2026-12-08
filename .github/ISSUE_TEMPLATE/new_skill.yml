@@ -1,0 +1,49 @@
+name: 提交新技能
+description: 你有一个从真实场景里沉淀出来的技能，想收进这个仓库
+title: "[新技能] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 技能名
+      description: 小写连字符，和目录名一致
+      placeholder: dxf-dimension-check
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 它解决什么真实问题
+      description: 写你实际遇到的场景，不要写想象中的需求
+      placeholder: 出完图要人工核对尺寸标注有没有漏、有没有标到中心线上
+    validations:
+      required: true
+
+  - type: textarea
+    id: how
+    attributes:
+      label: 它怎么做的
+      description: 关键步骤、用到的脚本与外部依赖
+
+  - type: textarea
+    id: files
+    attributes:
+      label: 目录结构
+      placeholder: |
+        SKILL.md
+        scripts/check_dims.py
+        references/公差速查.md
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 提交前确认
+      options:
+        - label: SKILL.md 的 frontmatter 有 name / description，描述里写清了触发场景
+          required: true
+        - label: 没有硬编码本机路径、公司名、真实图纸名、账号口令
+          required: true
+        - label: 外部依赖写进了说明，缺依赖时技能会明确停下而不是猜
+          required: true
